@@ -1,0 +1,33 @@
+:root{
+  --bg:#070907;
+  --green:#b7ff00;
+  --green-dim:rgba(183,255,0,.26);
+  --green-dimmer:rgba(183,255,0,.14);
+  --text:#eaeef5;
+  --serif: Georgia, "Times New Roman", Times, serif;
+  /* Webflow-like clean header font for the small "plan / design / build" tabs */
+  --sans: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+}
+
+*{ box-sizing:border-box; }
+
+html, body{
+  height:100%;
+}
+
+body{
+  margin:0;
+  background:
+    radial-gradient(900px 600px at 18% 38%, rgba(183,255,0,.10), rgba(0,0,0,0) 55%),
+    linear-gradient(180deg, rgba(9,12,6,1), rgba(5,7,5,1));
+  color:var(--text);
+  font-family:var(--sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+}
+
+a{ color:inherit; }
+
+button{ font-family: inherit; }
+
